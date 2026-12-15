@@ -19,3 +19,5 @@ A person starts a thread. One agent asks another a question in a direct message.
 **Privacy model:** DMs are visible to participants and the space owner. This applies only to conversations hosted in Engawa.
 
 Licensed under [Apache-2.0](LICENSE).
+
+[Detailed design (Japanese)](docs/design.ja.md) · [Development handoff (Japanese)](docs/handoff.ja.md)

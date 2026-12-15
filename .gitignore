@@ -12,3 +12,11 @@ logs/
 __pycache__/
 node_modules/
 dist/
+
+.envrc
+.local/
+private/
+*.token
+*.sqlite3*
+*.db-*
+*.keyring
